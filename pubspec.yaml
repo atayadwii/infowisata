@@ -1,0 +1,30 @@
+name: info_wisata
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+# Ini adalah perbaikannya. 
+# 'flutter', 'shared_preferences', 'google_nav_bar', dan 'cupertino_icons'
+# harus memiliki 2 spasi di depannya.
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.0.0 
+  google_nav_bar: ^5.0.0
+  cupertino_icons: ^1.0.2
+  dio: ^5.0.0 
+
+# Bagian ini biasanya ada di file default, tambahkan jika perlu
+flutter:
+  uses-material-design: true
+  # Untuk menambahkan font 'Poppins' (jika Anda menggunakannya)
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-Bold.ttf
+  #         weight: 700
